@@ -25,3 +25,4 @@ I'm an embedded systems developer focused on building practical hardware project
 ---
 
 > Building. Testing. Improving.
+> Thats all About me.
